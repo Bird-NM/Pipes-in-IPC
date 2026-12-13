@@ -1,0 +1,2 @@
+# IPC Pipes Studio
+Phòng thí nghiệm IPC cho NetBSD 10.1 amd64, X11, GTK 3. Mỗi lần chạy tạo tiến trình và kênh thật. Sáu nhóm thí nghiệm worker gồm một chiều, hai chiều, chia tổng, chờ I/O, pipeline và lỗi. Hai nhóm peer gồm FIFO một chiều và chat hai chiều. Overview, Monitor và Event Log dùng dữ liệu của phiên. Tiêu chí phát hành gồm kiểm thử trên NetBSD trong VirtualBox, dừng an toàn và xác minh tài nguyên sau khi đóng.
